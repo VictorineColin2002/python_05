@@ -1,0 +1,19 @@
+[project]
+name = "sealed-laboratory"
+version = "0.1.0"
+description = "Exercise 0: virtual environments and dependency management"
+authors = [
+    { name = "vcolin"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.1,<3",
+    "numpy>=1.25,<2"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
